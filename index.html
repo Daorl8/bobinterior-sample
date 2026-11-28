@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>비오비디자인 BOB DESIGN | 울산 인테리어 · 상업 · 주거 공간 · 브랜드 디자인</title>
+<meta name="description" content="직영 시공으로 퀄리티는 높이고, 소통은 더 편안하게. 울산 남구 월평로 158 인테리어 디자인 스튜디오 비오비디자인 · 실내건축공사업 면허 보유 · 견적 상담 무료." />
+<link rel="canonical" href="https://bobinterior-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="비오비디자인" />
+<meta property="og:title" content="비오비디자인 BOB DESIGN · 울산 인테리어" />
+<meta property="og:description" content="직영 시공으로 퀄리티는 높이고, 소통은 더 편안하게 · 처음부터 마무리까지 책임 시공합니다" />
+<meta property="og:url" content="https://bobinterior-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://bobinterior-sample.lgt3232.workers.dev/og-bob.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0E1F15" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<!-- 시안 도메인 = bobinterior-sample.lgt3232.workers.dev. 고객 인계 시 grep lgt3232 → canonical · og:url · og:image · JSON-LD url/image 치환 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "비오비디자인",
+  "alternateName": "BOB DESIGN",
+  "url": "https://bobinterior-sample.lgt3232.workers.dev/",
+  "image": "https://bobinterior-sample.lgt3232.workers.dev/og-bob.jpg",
+  "telephone": "+82-10-8996-6681",
+  "address": { "@type": "PostalAddress", "streetAddress": "월평로 158 1층", "addressLocality": "남구", "addressRegion": "울산광역시", "addressCountry": "KR" },
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "10:00", "closes": "22:00" }],
+  "sameAs": ["https://www.instagram.com/bob.interior/", "https://www.instagram.com/bob_design_group/", "https://blog.naver.com/bobdesign_", "https://m.place.naver.com/place/1017594628/home"]
+}
+</script>
+<style>
+@font-face{ font-family:"BOB Serif"; src:url("bob-bodoni-v01.woff2") format("woff2"); font-weight:400 600; font-display:swap; }
+@font-face{ font-family:"BOB Sans"; src:url("bob-pretendard-v01.woff2") format("woff2"); font-weight:300 700; font-display:swap; }
+:root{
+  --green:#0E1F15;   /* 로고 바탕 짙은 초록 */
+  --green2:#173226;
+  --gold:#A8874C;    /* 로고 금색 · 초록 위 5.1:1 (크림 위는 장식만) */
+  --gold-d:#7A5F2C;  /* 크림 위 금색 글자 5.3:1 */
+  --cream:#F5F1E8;
+  --ink:#1C2420;     /* 14.1:1 */
+  --soft:#5C635E;    /* 5.5:1 */
+  --line:#E2DBCC;
+  --on:#E9E4D8;      /* 초록 위 글자 13.5:1 */
+  --on-soft:#C9C3B5; /* 9.8:1 */
+  --r:2px;
+  --serif:"BOB Serif","BOB Sans",Georgia,serif;
+  --sans:"BOB Sans",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*{ box-sizing:border-box; }
+html{ scroll-behavior:auto; scroll-padding-top:114px; -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.8; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; padding-bottom:66px; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; }
+b, strong{ font-weight:600; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.dark :focus-visible{ outline-color:var(--gold); }   /* 초록 바탕(R-10 · R-54) */
+[tabindex="-1"]:focus{ outline:none; }
+.nw{ white-space:nowrap; }
+.sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.wrap{ width:min(100% - 40px, 1160px); margin:0 auto; }
+.dark{ background:var(--green); color:var(--on); }
+
+/* 헤더 */
+.top{ position:sticky; top:0; z-index:50; border-bottom:1px solid var(--green2); }
+.top .bar{ display:flex; align-items:center; justify-content:space-between; height:62px; }
+.logo img{ width:118px; height:auto; }
+.nav{ display:none; gap:32px; }
+.nav a, .snav a{ font-family:var(--serif); font-size:.84rem; letter-spacing:.16em; text-transform:uppercase; text-decoration:none; color:var(--on-soft); }
+.top .head-cta{ display:none; }
+.snav{ display:flex; border-top:1px solid var(--green2); }
+.snav a{ flex:1 1 0; display:flex; align-items:center; justify-content:center; min-height:42px; white-space:nowrap; font-size:.72rem; letter-spacing:.1em; }
+@media (min-width:900px){
+  .nav{ display:flex; } .snav{ display:none; } html{ scroll-padding-top:80px; }
+  .top .bar{ height:70px; display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); }
+  .top .head-cta{ display:inline-flex; justify-self:end; }
+}
+@media (hover:hover){ .nav a:hover, .snav a:hover{ color:var(--gold); } }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:.4em; min-height:50px; padding:0 20px; border:1px solid currentColor; border-radius:var(--r); font-size:.94rem; font-weight:600; text-decoration:none; background:transparent; transition:background-color .25s ease, color .25s ease; }
+.btn.gold{ background:var(--gold); border-color:var(--gold); color:var(--green); }
+.btn.ink{ background:var(--ink); border-color:var(--ink); color:#FFFFFF; }
+.head-cta.btn{ min-height:40px; font-size:.86rem; padding:0 16px; }
+@media (hover:hover){ .btn.gold:hover{ background:#BC9A5C; } .dark .btn:not(.gold):hover{ background:var(--green2); } .btn.ink:hover{ background:#333B36; } }
+</style>
+<style>
+/* 히어로: 사진 + 아래 어두운 초록 그라데이션 위 글자 */
+.hero{ position:relative; display:flex; align-items:flex-end; min-height:calc(100svh - 106px); overflow:hidden; }
+.hero picture, .hero picture img{ position:absolute; inset:0; width:100%; height:100%; }
+.hero picture img{ object-fit:cover; }
+.hero::after{ content:""; position:absolute; inset:0; background:linear-gradient(to top, rgba(14,31,21,.96) 0%, rgba(14,31,21,.88) 38%, rgba(14,31,21,.45) 66%, rgba(14,31,21,.05) 88%); pointer-events:none; }
+.hero .inner{ position:relative; z-index:2; padding:120px 0 40px; }
+.hero .kick{ margin:0 0 14px; font-family:var(--serif); font-size:.8rem; letter-spacing:.14em; color:var(--gold); }
+.hero h1{ margin:0; font-weight:700; font-size:clamp(1.6rem, 6.4vw, 2.9rem); line-height:1.35; color:#FFFFFF; }
+.hero .sub{ margin:12px 0 0; color:var(--on-soft); }
+.hero .btns{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr); gap:6px; margin-top:24px; max-width:480px; }
+.hero .btns .btn{ padding:0 8px; white-space:nowrap; }
+.hero .btns .btn:not(.gold){ background:rgba(14,31,21,.5); }
+/* 900 미만: 사진(4:3) 위 · 글자는 초록 바탕 아래 — 하단 바에 버튼이 가리지 않게(R-46) */
+@media (max-width:899.98px){
+  .hero{ display:block; min-height:0; }
+  .hero picture, .hero picture img{ position:static; height:auto; }
+  .hero picture img{ aspect-ratio:16/9; object-position:50% 80%; }
+  .hero::after{ display:none; }
+  .hero .inner{ padding:20px 0 36px; }
+  .hero .kick{ display:none; }
+}
+@media (min-width:900px){ .hero{ min-height:calc(100svh - 71px); } .hero::after{ background:linear-gradient(to top, rgba(14,31,21,.94) 0%, rgba(14,31,21,.7) 34%, rgba(14,31,21,.2) 62%, rgba(14,31,21,0) 82%); } .hero .inner{ padding-bottom:72px; } }
+
+/* 믿을 점 띠 */
+.trust{ background:var(--green2); color:var(--on); }
+.trust ul{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:1px; margin:0; padding:0; list-style:none; }
+.trust li{ padding:18px 12px; text-align:center; font-size:.92rem; }
+.trust li b{ display:block; font-family:var(--serif); font-weight:400; font-size:.74rem; letter-spacing:.14em; color:var(--gold); }
+@media (min-width:768px){ .trust ul{ grid-template-columns:repeat(4, minmax(0,1fr)); } .trust li{ padding:24px 12px; } }
+
+/* 공통 섹션 */
+.sec{ padding:88px 0; }
+.sec.white{ background:#FFFFFF; }
+.sec h2{ margin:0; font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem, 7vw, 3rem); line-height:1.1; letter-spacing:.06em; text-transform:uppercase; }
+.sec .sub{ margin:12px 0 0; color:var(--soft); }
+.dark .sub{ color:var(--on-soft); }
+.rule{ width:40px; height:2px; margin:18px 0 0; background:var(--gold); border:0; }
+
+/* 서비스 */
+.svc{ display:grid; gap:14px; margin-top:40px; }
+.svc article{ background:#FFFFFF; border:1px solid var(--line); border-radius:var(--r); overflow:hidden; }
+.svc img{ width:100%; aspect-ratio:4/3; object-fit:cover; }
+.svc .in{ padding:22px 22px 24px; }
+.svc .no{ font-family:var(--serif); font-size:.8rem; letter-spacing:.12em; color:var(--gold-d); }
+.svc h3{ margin:6px 0 6px; font-size:1.2rem; }
+.svc p{ margin:0; color:var(--soft); }
+@media (min-width:900px){ .svc{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; } }
+
+/* 작업 사진 */
+.works{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:6px; margin-top:40px; }
+.works figure{ position:relative; margin:0; }
+.works img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
+.works figcaption{ position:absolute; left:8px; top:8px; padding:2px 8px; border-radius:var(--r); background:rgba(14,31,21,.82); color:var(--on); font-size:.72rem; }
+@media (min-width:768px){ .works{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; } }
+.more{ margin:22px 0 0; color:var(--soft); }
+.more a{ color:var(--ink); text-underline-offset:3px; }
+
+/* 프로젝트(가게 이름) */
+.pj{ display:flex; flex-wrap:wrap; gap:8px; margin:36px 0 0; padding:0; list-style:none; }
+.pj li{ padding:10px 16px; border:1px solid var(--green2); border-radius:var(--r); font-size:.94rem; color:var(--on); }
+
+/* 소개 */
+.about{ display:grid; gap:36px; margin-top:36px; }
+.about .q{ margin:0; font-weight:700; font-size:clamp(1.25rem, 4.6vw, 1.7rem); line-height:1.55; }
+.about ul{ margin:0; padding:0; list-style:none; border-top:1px solid var(--ink); }
+.about li{ padding:14px 0; border-bottom:1px solid var(--line); }
+.about li b{ display:block; font-family:var(--serif); font-weight:400; font-size:.74rem; letter-spacing:.14em; color:var(--gold-d); }
+@media (min-width:900px){ .about{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:start; } }
+
+/* 문의 */
+.contact{ display:grid; gap:36px; margin-top:36px; }
+.contact .btns{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:8px; margin-top:22px; }
+.contact .btns .gold{ grid-column:1 / -1; }
+.contact dl{ margin:0; }
+.contact dt{ font-family:var(--serif); font-size:.74rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); padding-top:14px; }
+.contact dd{ margin:2px 0 0; padding-bottom:14px; border-bottom:1px solid var(--green2); }
+.contact dd p{ margin:0; }
+.contact dd a{ text-underline-offset:3px; }
+.map{ display:block; width:100%; height:300px; margin-top:24px; border:0; border-radius:var(--r); background:var(--green2); }
+@media (min-width:900px){ .contact{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; } }
+
+/* 푸터 · 하단 바 */
+.foot{ padding:48px 0 40px; text-align:center; border-top:1px solid var(--green2); }
+.foot .logo{ display:inline-block; }
+.foot .logo img{ width:120px; margin:0 auto; }
+.foot p{ margin:14px 0 0; font-size:.88rem; color:var(--on-soft); }
+.foot nav{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px 20px; margin-top:16px; }
+.foot nav a{ font-size:.9rem; text-underline-offset:3px; }
+.foot small{ display:block; margin-top:24px; font-size:.76rem; color:var(--on-soft); }
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:6px; padding:8px 10px calc(8px + env(safe-area-inset-bottom)); background:var(--green); border-top:1px solid var(--green2); }
+.quick a{ display:flex; align-items:center; justify-content:center; min-height:48px; border:1px solid var(--on-soft); border-radius:var(--r); font-size:.88rem; font-weight:600; text-decoration:none; color:var(--on); }
+.quick a.gold{ background:var(--gold); border-color:var(--gold); color:var(--green); }
+.quick :focus-visible{ outline-color:var(--gold); }
+@media (min-width:900px){ .quick{ display:none; } body{ padding-bottom:0; } }
+
+/* 나타나기 (강제 재생 · setInterval) */
+.js .reveal{ opacity:0; translate:0 14px; transition:opacity .9s ease var(--d,0s), translate .9s ease var(--d,0s); }
+.js .reveal.in{ opacity:1; translate:0 0; }
+</style>
+<noscript><style>.js .reveal{ opacity:1; translate:0 0; }</style></noscript>
+</head>
+<body>
+<header class="top dark" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="BOB DESIGN 비오비디자인 처음으로"><img src="bob-logo.svg" alt="BOB DESIGN" width="118" height="48" /></a>
+    <nav class="nav" aria-label="섹션">
+      <a href="#service">service</a><a href="#works">works</a><a href="#about">about</a><a href="#contact">contact</a>
+    </nav>
+    <a class="btn gold head-cta" href="tel:01089966681">견적 상담</a>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#service">service</a><a href="#works">works</a><a href="#about">about</a><a href="#contact">contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero dark" aria-labelledby="hero-h">
+    <picture>
+      <img src="bob-hero.webp" alt="초록 벽 아래 노란 의자와 흰 테이블이 놓인 매장" width="1600" height="900" fetchpriority="high" />
+    </picture>
+    <div class="wrap inner">
+      <p class="kick">INTERIOR | EXTERIOR | HOME STYLING | BRANDING</p>
+      <h1 id="hero-h">직영 시공으로 퀄리티는 높이고, <span class="nw">소통은 더 편안하게</span><span class="sr"> 비오비디자인</span></h1>
+      <p class="sub">처음부터 마무리까지 <span class="nw">책임 시공합니다:)</span></p>
+      <div class="btns">
+        <a class="btn gold" href="tel:01089966681">전화 상담</a>
+        <a class="btn" href="sms:01089966681">문자</a>
+        <a class="btn" href="#works">시공 사례</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="비오비디자인 안내">
+    <ul class="wrap">
+      <li><b>LICENSE</b>실내건축공사업 <span class="nw">면허 보유</span></li>
+      <li><b>DIRECT</b>직영 시공</li>
+      <li><b>A/S</b>A/S 10년 보장</li>
+      <li><b>FREE</b>견적 상담 무료</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="service" aria-labelledby="service-h">
+    <div class="wrap">
+      <h2 id="service-h" class="reveal">Service<span class="sr"> 시공 분야</span></h2>
+      <hr class="rule reveal" />
+      <p class="sub reveal">생각하시는 것보다 부담 없이 <span class="nw">시작하실 수 있으며,</span><br />고객님의 예산과 취향에 맞춘 맞춤 상담을 <span class="nw">진행해 드립니다.</span></p>
+      <div class="svc">
+        <article class="reveal"><img src="bob-s1.webp" alt="우드 벽과 긴 테이블이 놓인 식당 인테리어" width="900" height="675" loading="lazy" /><div class="in"><span class="no">01</span><h3>상업 공간 인테리어</h3><p>카페 · 식당 · 미용실 · 헬스장 · 학원</p></div></article>
+        <article class="reveal"><img src="bob-s2.webp" alt="매립 수납장과 간접조명이 있는 집 현관 복도" width="900" height="675" loading="lazy" /><div class="in"><span class="no">02</span><h3>주거 공간 인테리어</h3><p>Home Styling</p></div></article>
+        <article class="reveal"><img src="bob-s3.webp" alt="우드 루버 벽에 단 가게 이름 사인" width="900" height="675" loading="lazy" /><div class="in"><span class="no">03</span><h3>브랜드 디자인</h3><p>Branding</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec white" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <h2 id="works-h" class="reveal">Works<span class="sr"> 시공 사례</span></h2>
+      <hr class="rule reveal" />
+      <div class="works">
+        <figure class="reveal"><img src="bob-w1.webp" alt="유리 칸막이와 간접조명 카운터가 있는 매장" width="800" height="800" loading="lazy" /><figcaption>상업</figcaption></figure>
+        <figure class="reveal"><img src="bob-w2.webp" alt="통유리창과 우드 테이블이 놓인 식당" width="800" height="800" loading="lazy" /><figcaption>상업</figcaption></figure>
+        <figure class="reveal"><img src="bob-w4.webp" alt="밤에 불 켜진 카페 정면" width="800" height="800" loading="lazy" /><figcaption>상업</figcaption></figure>
+        <figure class="reveal"><img src="bob-w5.webp" alt="운동 기구가 놓인 헬스장" width="800" height="800" loading="lazy" /><figcaption>상업</figcaption></figure>
+        <figure class="reveal"><img src="bob-w6.webp" alt="우드 수납장과 의자가 있는 미용실" width="800" height="800" loading="lazy" /><figcaption>상업</figcaption></figure>
+        <figure class="reveal"><img src="bob-w3.webp" alt="흰 카운터가 있는 밝은 매장 입구" width="800" height="800" loading="lazy" /><figcaption>상업</figcaption></figure>
+        <figure class="reveal"><img src="bob-w7.webp" alt="짙은 색 아일랜드와 바 의자가 있는 주방" width="800" height="800" loading="lazy" /><figcaption>주거</figcaption></figure>
+        <figure class="reveal"><img src="bob-w8.webp" alt="간접조명 천장과 실링팬이 있는 거실" width="800" height="800" loading="lazy" /><figcaption>주거</figcaption></figure>
+        <figure class="reveal"><img src="bob-w9.webp" alt="밝은 거실과 베이지 소파" width="800" height="800" loading="lazy" /><figcaption>주거</figcaption></figure>
+      </div>
+      <p class="more reveal">더 많은 현장은 <a href="https://www.instagram.com/bob.interior/" target="_blank" rel="noopener">인스타그램 <span class="nw">@bob.interior</span></a> · <a href="https://blog.naver.com/bobdesign_" target="_blank" rel="noopener">블로그</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec dark" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <h2 id="projects-h" class="reveal">Projects<span class="sr"> 시공한 가게</span></h2>
+      <hr class="rule reveal" />
+      <p class="sub reveal">인스타그램 하이라이트에 정리된 <span class="nw">상업 공간 현장이에요.</span></p>
+      <ul class="pj reveal">
+        <li>소담재 떡공방</li><li>헤일리 영어학원</li><li>바나고펫</li><li>베이커리엔소</li><li>ON_Hee</li><li>B.YUL</li><li>COOKIE_A</li><li>데이지민에스테틱</li><li>샤브모락</li><li>도쿄이발소</li><li>리에르헤어</li><li>모모짐 헬스장</li><li>스포트라이트 사진관</li><li>제이민 스튜디오</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h" class="reveal">About<span class="sr"> 비오비디자인 소개</span></h2>
+      <hr class="rule reveal" />
+      <div class="about">
+        <p class="q reveal">직영 시공으로 퀄리티는 높이고, 소통은 더 편안하게<br />처음부터 마무리까지 <span class="nw">책임 시공합니다:)</span></p>
+        <ul class="reveal">
+          <li><b>STUDIO</b>인테리어 디자인 스튜디오</li>
+          <li><b>LICENSE</b>A/S 10년 보장 건설면허 업체 <span class="nw">비오비디자인입니다.</span></li>
+          <li><b>PARTNER</b>오늘의집 스탠다드 업체 비오비디자인</li>
+          <li><b>TALK</b>원활한 소통, <span class="nw">합리적인 가격</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h" class="reveal">Contact<span class="sr"> 상담 · 오시는 길</span></h2>
+      <hr class="rule reveal" />
+      <p class="sub reveal">견적 상담 무료 · DM / 문자 / 전화</p>
+      <div class="contact">
+        <div class="reveal">
+          <dl>
+            <dt>tel</dt>
+            <dd><p><a href="tel:01089966681">010-8996-6681</a></p></dd>
+            <dt>hours</dt>
+            <dd><p>매일 10:00 - 22:00</p></dd>
+            <dt>address</dt>
+            <dd><p>울산 남구 월평로 158 1층 <span class="nw">비오비디자인그룹</span></p><p>신정5동 행정복지센터 맞은편 쪽에 <span class="nw">위치해 있습니다.</span></p></dd>
+            <dt>map</dt>
+            <dd><p><a href="https://map.naver.com/p/entry/place/1017594628" target="_blank" rel="noopener">네이버 지도에서 보기</a></p></dd>
+          </dl>
+          <div class="btns">
+            <a class="btn gold" href="tel:01089966681">전화 상담</a>
+            <a class="btn" href="sms:01089966681">문자</a>
+            <a class="btn" href="https://www.instagram.com/bob.interior/" target="_blank" rel="noopener">인스타그램 DM</a>
+          </div>
+        </div>
+        <iframe class="map reveal" title="비오비디자인 위치 지도" src="https://maps.google.com/maps?q=%EC%9A%B8%EC%82%B0%20%EB%82%A8%EA%B5%AC%20%EC%9B%94%ED%8F%89%EB%A1%9C%20158&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="BOB DESIGN 처음으로"><img src="bob-logo.svg" alt="BOB DESIGN" width="120" height="49" loading="lazy" /></a>
+    <p>비오비디자인 · 울산 남구 월평로 158 1층 · <span class="nw">매일 10:00–22:00</span></p>
+    <nav aria-label="외부 링크">
+      <a href="tel:01089966681">010-8996-6681</a>
+      <a href="https://www.instagram.com/bob.interior/" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://blog.naver.com/bobdesign_" target="_blank" rel="noopener">블로그</a>
+      <a href="https://m.place.naver.com/place/1017594628/home" target="_blank" rel="noopener">네이버 플레이스</a>
+    </nav>
+    <small>© BOB DESIGN · 샘플 사이트</small>
+  </div>
+</footer>
+
+<nav class="quick dark" aria-label="빠른 연결">
+  <a class="gold" href="tel:01089966681">전화 상담</a>
+  <a href="sms:01089966681">문자</a>
+  <a href="https://www.instagram.com/bob.interior/" target="_blank" rel="noopener">인스타</a>
+</nav>
+
+<script>
+(function(){
+  var pending=[].slice.call(document.querySelectorAll('.reveal'));
+  pending.forEach(function(el){
+    var sib=[].slice.call(el.parentNode.children).filter(function(c){ return c.classList.contains('reveal'); });
+    if(sib.length>1){ el.style.setProperty('--d',(Math.min(sib.indexOf(el),5)*0.07)+'s'); }
+  });
+  function showAll(){ pending.forEach(function(el){ el.classList.add('in'); }); pending=[]; }
+  var t=setInterval(function(){
+    if(!pending.length){ clearInterval(t); return; }
+    if(window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4){ showAll(); return; }
+    var line=window.innerHeight*0.9;
+    pending=pending.filter(function(el){
+      if(el.getBoundingClientRect().top < line){ el.classList.add('in'); return false; }
+      return true;
+    });
+  },120);
+
+  /* 부드러운 스크롤(R-25): rAF 직접 이동 · 폴백 · 휠/터치면 중단 · 끝나면 대상 포커스 */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var tg=document.querySelector(id); if(!tg) return;
+    e.preventDefault();
+    var head=document.querySelector('.top'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset; var y1=(id==='#top') ? 0 : Math.max(0, tg.getBoundingClientRect().top+y0-off);
+    var dur=700, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(!tg.hasAttribute('tabindex')){ tg.setAttribute('tabindex','-1'); } tg.focus({preventScroll:true}); }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
